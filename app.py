@@ -24,7 +24,6 @@ IMPORTANT — run this yourself before demoing:
     synthetic/staged. Do not use real children's or real farmers' data without consent.
 """
 
-import os
 import io
 import json
 import datetime as dt
@@ -35,8 +34,6 @@ import streamlit as st
 from gemini_client import (
     diagnose_crop_photo,
     extract_report_from_text,
-    get_api_key,
-    is_gemini_available,
 )
 from weather import get_weather_summary
 from satellite import get_ndvi_trend
@@ -78,38 +75,6 @@ L = lang.startswith("हिंदी")
 def t(en, hi):
     """Tiny inline translation helper."""
     return hi if L else en
-
-# Sidebar Gemini Status & API Key configuration
-st.sidebar.markdown("---")
-st.sidebar.markdown(f"### {t('🤖 Gemini AI Setup', '🤖 Gemini AI सेटअप')}")
-current_key = get_api_key()
-if is_gemini_available():
-    st.sidebar.success(t("🟢 Gemini Vision AI: Active", "🟢 Gemini AI: सक्रिय"))
-else:
-    st.sidebar.warning(t("🟠 Gemini AI: Demo Mode (No Key)", "🟠 Gemini AI: डेमो मोड (की नहीं मिली)"))
-
-key_input = st.sidebar.text_input(
-    t("Gemini API Key", "Gemini API कुंजी"),
-    value=current_key,
-    type="password",
-    help=t(
-        "Free key from https://aistudio.google.com/apikey",
-        "https://aistudio.google.com/apikey से मुफ्त की प्राप्त करें",
-    ),
-    key="sidebar_gemini_key",
-)
-if key_input and key_input.strip() != current_key:
-    new_key = key_input.strip()
-    st.session_state["user_gemini_api_key"] = new_key
-    secrets_path = os.path.join(os.path.dirname(__file__), ".streamlit", "secrets.toml")
-    try:
-        os.makedirs(os.path.dirname(secrets_path), exist_ok=True)
-        with open(secrets_path, "w", encoding="utf-8") as f:
-            f.write(f'GEMINI_API_KEY = "{new_key}"\n')
-    except Exception:
-        pass
-    st.sidebar.success(t("API Key saved!", "API कुंजी सहेजी गई!"))
-    st.rerun()
 
 st.title(t("Fasal Saakshi — Crop Advisory", "फसल साक्षी — फसल सलाह"))
 st.caption(
@@ -198,13 +163,13 @@ with tab_advisory:
         st.markdown(
             t(
                 """
-- 🩺 **Disease/health check** — Gemini vision reads the photo
+- 🩺 **Disease/health check** — AI reads the photo
 - 🌦️ **Weather** — live forecast and recent conditions for your plot
 - 🛰️ **Vegetation trend** — is the field greener or more stressed than 2 weeks ago
 - 🌍 **Regenerative tip** — one practical, low-cost practice for this crop and season
                 """,
                 """
-- 🩺 **बीमारी की जांच** — फोटो से Gemini AI बीमारी पहचानता है
+- 🩺 **बीमारी की जांच** — AI फोटो से बीमारी पहचानता है
 - 🌦️ **मौसम** — आपके खेत के लिए ताज़ा पूर्वानुमान
 - 🛰️ **वनस्पति रुझान** — खेत 2 हफ्ते पहले से बेहतर है या कमज़ोर
 - 🌍 **टिकाऊ खेती सुझाव** — इस फसल और मौसम के लिए एक आसान उपाय
@@ -348,8 +313,8 @@ with tab_about:
     st.markdown(
         """
 ### What this prototype demonstrates
-- **Google AI (Gemini) integration**: crop photo → structured diagnosis (JSON), used to
-  drive the advisory — not just a raw chat prompt.
+- **AI-powered diagnosis**: crop photo → structured diagnosis (JSON), used to drive the
+  advisory — not just a raw chat prompt.
 - **Real weather data**: live Open-Meteo API call for the selected plot and date.
 - **Vegetation trend**: currently **illustrative sample data** standing in for a Google
   Earth Engine NDVI query (see `satellite.py` — the real query is stubbed and documented,
