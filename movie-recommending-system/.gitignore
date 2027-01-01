@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Model similarity matrix (>100MB file limit)
+similarity.pkl
+model/similarity.pkl
+*.pkl.gz
