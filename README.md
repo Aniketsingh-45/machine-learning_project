@@ -34,11 +34,11 @@ Click any **Open Live App** link below to try the deployed application right awa
 
 | Project | What It Does (In Simple Terms) | Core AI / ML Approach | Live Website | Docs & Code |
 | :--- | :--- | :--- | :--- | :--- |
-| **🌍 [Life Expectancy Predictor](life-expectancy/README.md)** | Estimates a country's average life expectancy from 19 health, education, and economic indicators. | Random Forest Regressor (`scikit-learn`) | [🌐 Open Live App](https://life-expectancy-1.streamlit.app/) | [README](life-expectancy/README.md) · [App](life-expectancy/app.py) |
-| **🌾 [Fasal Saakshi](fasal-saakshi/README.md)** | Diagnoses crop health from a photo, checks local weather, gives bilingual farming advice, and builds insurance-ready PDF reports. | Google Gemini Vision + Rule Engine + Open-Meteo | [🌐 Open Live App](https://fasal-saakshi-crop-health.streamlit.app/) | [README](fasal-saakshi/README.md) · [App](fasal-saakshi/app.py) · [Deploy Guide](fasal-saakshi/DEPLOYMENT_GUIDE.md) |
-| **🎬 [CineMatch](movie-recommending-system/README.md)** | Finds movies similar to your favorites using plots, genres, cast, and directors, complete with live posters and match scores. | NLP Bag-of-Words (`CountVectorizer`) + Cosine Similarity | [🌐 Open Live App](https://movie-recommanding-system1.streamlit.app/) | [README](movie-recommending-system/README.md) · [App](movie-recommending-system/app.py) |
+| **🌍 [Life Expectancy Predictor](life-expectancy/README.md)** | Estimates a country's average life expectancy from 19 health, education, and economic indicators. | Random Forest Regressor (`scikit-learn`) | [🌐 Open Live App](https://life-expectancy-2.streamlit.app/) | [README](life-expectancy/README.md) · [App](life-expectancy/app.py) |
+| **🌾 [Fasal Saakshi](fasal-saakshi/README.md)** | Diagnoses crop health from a photo, checks local weather, gives bilingual farming advice, and builds insurance-ready PDF reports. | Google Gemini Vision + Rule Engine + Open-Meteo | [🌐 Open Live App](https://fasal-saakshi-crop-health-1.streamlit.app/) | [README](fasal-saakshi/README.md) · [App](fasal-saakshi/app.py) · [Deploy Guide](fasal-saakshi/DEPLOYMENT_GUIDE.md) |
+| **🎬 [CineMatch](movie-recommending-system/README.md)** | Finds movies similar to your favorites using plots, genres, cast, and directors, complete with live posters and match scores. | NLP Bag-of-Words (`CountVectorizer`) + Cosine Similarity | [🌐 Open Live App](https://movie-recommanding-system-1.streamlit.app/) | [README](movie-recommending-system/README.md) · [App](movie-recommending-system/app.py) |
 | **🎵 [VibeSync](song-recommending-system/README.md)** | Recommends Indian songs (Hindi, Tamil, Punjabi, Telugu) with a similar musical vibe, album cover art, and 30-second previews. | Acoustic Feature Scaling + Cosine Similarity (FastAPI + Streamlit) | [🌐 Open Live App](https://vibe-sync-pro.streamlit.app/) | [README](song-recommending-system/README.md) · [UI](song-recommending-system/app.py) · [API](https://song-recommanding-system.onrender.com) |
-| **💬 [ChatScape](whatsapp-chat-analysis/README.md)** | Turns exported WhatsApp `.txt` chats into visual insights: peak hours, top words & emojis, shared links, and politeness stats. | Regex Log Parser + Pandas Analytics | [🌐 Open Live App](https://chatscape-chat-analysis.streamlit.app/) | [README](whatsapp-chat-analysis/README.md) · [App](whatsapp-chat-analysis/app.py) |
+| **💬 [ChatScape](whatsapp-chat-analysis/README.md)** | Turns exported WhatsApp `.txt` chats into visual insights: peak hours, top words & emojis, shared links, and politeness stats. | Regex Log Parser + Pandas Analytics | [🌐 Open Live App](https://chatscape-chat-analyser.streamlit.app/) | [README](whatsapp-chat-analysis/README.md) · [App](whatsapp-chat-analysis/app.py) |
 
 ---
 
@@ -48,7 +48,7 @@ Click any **Open Live App** link below to try the deployed application right awa
 
 > **Predict how health, schooling, and economic indicators shape national life expectancy.**
 
-- **🔗 Links:** [🌐 Live Website](https://life-expectancy-1.streamlit.app/) · [📖 Project README](life-expectancy/README.md) · [💻 App Code](life-expectancy/app.py) · [📓 Random Forest Notebook](life-expectancy/train_with_RF%20%281%29.ipynb) · [📓 XGBoost Notebook](life-expectancy/Doing_XGboost.ipynb) · [🐳 DockerFile](life-expectancy/DockerFile)
+- **🔗 Links:** [🌐 Live Website](https://life-expectancy-2.streamlit.app/) · [📖 Project README](life-expectancy/README.md) · [💻 App Code](life-expectancy/app.py) · [📓 Random Forest Notebook](life-expectancy/train_with_RF%20%281%29.ipynb) · [📓 XGBoost Notebook](life-expectancy/Doing_XGboost.ipynb) · [🐳 DockerFile](life-expectancy/DockerFile)
 
 **What you can do:**
 - Pick an illustrative baseline scenario from the sidebar or customize **19 indicators** across four tabs (*Country & Economy*, *Health & Immunization*, *Demographics & Mortality*, and *Lifestyle & Education*).
@@ -65,7 +65,7 @@ Click any **Open Live App** link below to try the deployed application right awa
 
 > **AI-powered crop health check, localised weather intelligence, and loss-evidence PDF generator for small farmers.**
 
-- **🔗 Links:** [🌐 Live Website](https://fasal-saakshi-crop-health.streamlit.app/) · [📖 Project README](fasal-saakshi/README.md) · [💻 App Code](fasal-saakshi/app.py) · [🚀 Deployment Guide](fasal-saakshi/DEPLOYMENT_GUIDE.md)
+- **🔗 Links:** [🌐 Live Website](https://fasal-saakshi-crop-health-1.streamlit.app/) · [📖 Project README](fasal-saakshi/README.md) · [💻 App Code](fasal-saakshi/app.py) · [🚀 Deployment Guide](fasal-saakshi/DEPLOYMENT_GUIDE.md)
 
 **What you can do:**
 - Upload a crop photo for a plain-language condition read, severity assessment, and recommended next steps (works with a **Gemini API key** or out-of-the-box in `[DEMO MODE]`).
@@ -83,7 +83,7 @@ Click any **Open Live App** link below to try the deployed application right awa
 
 > **Discover your next watch based on story DNA, cast, genres, and directorial style.**
 
-- **🔗 Links:** [🌐 Live Website](https://movie-recommanding-system1.streamlit.app/) · [📖 Project README](movie-recommending-system/README.md) · [💻 App Code](movie-recommending-system/app.py) · [📓 Training Notebook](movie-recommending-system/movie_recomader_system.ipynb) · [📦 Standalone Repo](https://github.com/Aniketsingh-45/movie_recommanding_system)
+- **🔗 Links:** [🌐 Live Website](https://movie-recommanding-system-1.streamlit.app/) · [📖 Project README](movie-recommending-system/README.md) · [💻 App Code](movie-recommending-system/app.py) · [📓 Training Notebook](movie-recommending-system/movie_recomader_system.ipynb) · [📦 Standalone Repo](https://github.com/Aniketsingh-45/movie_recommanding_system)
 
 **What you can do:**
 - Search across **4,806 indexed movies** or hit **Surprise Me** for instant discovery.
@@ -117,7 +117,7 @@ Click any **Open Live App** link below to try the deployed application right awa
 
 > **Turn raw WhatsApp `.txt` exports into clear, interactive conversation analytics.**
 
-- **🔗 Links:** [🌐 Live Website](https://chatscape-chat-analysis.streamlit.app/) · [📖 Project README](whatsapp-chat-analysis/README.md) · [💻 App Code](whatsapp-chat-analysis/app.py) · [🧹 Parser](whatsapp-chat-analysis/preprocessor.py) · [📊 Analytics Engine](whatsapp-chat-analysis/helper.py)
+- **🔗 Links:** [🌐 Live Website](https://chatscape-chat-analyser.streamlit.app/) · [📖 Project README](whatsapp-chat-analysis/README.md) · [💻 App Code](whatsapp-chat-analysis/app.py) · [🧹 Parser](whatsapp-chat-analysis/preprocessor.py) · [📊 Analytics Engine](whatsapp-chat-analysis/helper.py)
 
 **What you can do:**
 - Export any personal or group WhatsApp chat (*Without Media* `.txt`), upload it, and explore overall or per-person statistics across any custom date range.

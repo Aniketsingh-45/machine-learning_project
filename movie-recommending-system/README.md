@@ -9,7 +9,7 @@
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)](https://github.com/Aniketsingh-45/movie_recommanding_system)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**[🎬 Try CineMatch live](https://movie-recommanding-system1.streamlit.app/)**
+**[🎬 Try CineMatch live](https://movie-recommanding-system-1.streamlit.app/)**
 
 *An intelligent, content-based movie recommendation engine featuring an editorial cinema design, real-time poster retrieval, interactive similarity analytics, and vector space NLP filtering.*
 

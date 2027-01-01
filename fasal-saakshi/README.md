@@ -3,15 +3,15 @@
 AI-powered, localised crop advisory for small farmers — with a bonus loss-evidence
 packet for insurance claims.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fasal-saakshi-crop-health.streamlit.app/)
-> 🌐 **Live Demo URL:** [https://fasal-saakshi-crop-health.streamlit.app/](https://fasal-saakshi-crop-health.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fasal-saakshi-crop-health-1.streamlit.app/)
+> 🌐 **Live Demo URL:** [https://fasal-saakshi-crop-health-1.streamlit.app/](https://fasal-saakshi-crop-health-1.streamlit.app/)
 
 Built for **Build with AI: Code for Communities, Second Edition**
 **Track 4 — AgriN & Regenerative Agricultural Intelligence**
 
 ## 🌐 Live Prototype
 The application is deployed and live on Streamlit Community Cloud:  
-👉 **[https://fasal-saakshi-crop-health.streamlit.app/](https://fasal-saakshi-crop-health.streamlit.app/)**
+👉 **[https://fasal-saakshi-crop-health-1.streamlit.app/](https://fasal-saakshi-crop-health-1.streamlit.app/)**
 
 ## What it does
 
@@ -64,7 +64,7 @@ before recording your demo video.
 ## Deployment Details
 
 The live prototype is hosted on **Streamlit Community Cloud**:
-- **Live URL:** [https://fasal-saakshi-crop-health.streamlit.app/](https://fasal-saakshi-crop-health.streamlit.app/)
+- **Live URL:** [https://fasal-saakshi-crop-health-1.streamlit.app/](https://fasal-saakshi-crop-health-1.streamlit.app/)
 - **Deployment Guide:** See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for full instructions on Streamlit Cloud, Render, Hugging Face Spaces, and Docker.
 
 ## Tech stack

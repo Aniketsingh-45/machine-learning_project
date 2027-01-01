@@ -1,6 +1,6 @@
 # 🚀 Deployment Guide — Fasal Saakshi
 
-> 🌐 **Currently Live At:** [https://fasal-saakshi-crop-health.streamlit.app/](https://fasal-saakshi-crop-health.streamlit.app/)
+> 🌐 **Currently Live At:** [https://fasal-saakshi-crop-health-1.streamlit.app/](https://fasal-saakshi-crop-health-1.streamlit.app/)
 
 This guide explains **how** and **where** to deploy your **Fasal Saakshi** application for free, step-by-step.
 
