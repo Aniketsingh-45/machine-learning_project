@@ -4,6 +4,9 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.61%2B-FF4B4B.svg)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.6%2B-F7931E.svg)
 ![Docker](https://img.shields.io/badge/Docker-Supported-2496ED.svg)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://life-expectancy-1.streamlit.app/)
+
+> 🌐 **Live Website:** [https://life-expectancy-1.streamlit.app/](https://life-expectancy-1.streamlit.app/) — Try the app directly in your browser without installing anything.
 
 An interactive machine learning web application built with **Streamlit**, **Pandas**, **Plotly**, and **scikit-learn** that predicts the life expectancy of a country's population based on various health, demographic, and socioeconomic indicators.
 
@@ -88,7 +91,7 @@ You can run this application either locally using Python or via Docker.
 
 #### 1. Clone/Navigate to the Repository
 ```bash
-cd life_expectancy_app
+cd life-expectancy
 ```
 
 #### 2. Set Up a Virtual Environment (Recommended)
@@ -138,6 +141,8 @@ App dependencies are pinned in `requirements.txt` for repeatable installs. Keep 
 ---
 
 ## 💡 How to Use
+
+Open the hosted web app at **[https://life-expectancy-1.streamlit.app/](https://life-expectancy-1.streamlit.app/)** (or start it locally) and follow these steps:
 
 1. **Choose a starting profile**: Optionally select an illustrative sample from the sidebar.
 2. **Adjust indicators**: Use the tabs to edit country, health, mortality, and lifestyle inputs.
