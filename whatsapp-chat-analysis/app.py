@@ -1,6 +1,13 @@
+import sys
+from pathlib import Path
 import streamlit as st
 import altair as alt
 import importlib
+
+BASE_DIR = Path(__file__).resolve().parent
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
+
 import preprocessor
 import helper
 import pandas as pd

@@ -26,10 +26,16 @@ IMPORTANT — run this yourself before demoing:
 
 import io
 import json
+import sys
 import datetime as dt
+from pathlib import Path
 
 # pyrefly: ignore [missing-import]
 import streamlit as st
+
+BASE_DIR = Path(__file__).resolve().parent
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
 
 from gemini_client import (
     diagnose_crop_photo,

@@ -7,6 +7,7 @@ from typing import List, Tuple
 import requests
 import streamlit as st
 
+BASE_DIR = Path(__file__).resolve().parent
 
 API_URL = "https://song-recommanding-system.onrender.com".rstrip("/")
 FALLBACK_ART = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&auto=format&fit=crop&q=85"
@@ -73,7 +74,7 @@ st.markdown(
 @st.cache_data(show_spinner=False)
 def get_all_dataset_songs() -> List[str]:
     try:
-        data_path = Path(__file__).parent / "model" / "indian_songs_dict.pkl"
+        data_path = BASE_DIR / "model" / "indian_songs_dict.pkl"
         with data_path.open("rb") as file:
             data = pickle.load(file)
         raw_tracks = data.get("track_name", []) if isinstance(data, dict) else []

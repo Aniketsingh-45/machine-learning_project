@@ -1,3 +1,4 @@
+from pathlib import Path
 from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel
 import pandas as pd
@@ -8,12 +9,16 @@ import requests
 from concurrent.futures import ThreadPoolExecutor
 from sklearn.metrics.pairwise import cosine_similarity
 
+BASE_DIR = Path(__file__).resolve().parent
+
 app = FastAPI(title="Smart Music Recommender API", version="2.1")
 
 # File loading
-songs_dict = pickle.load(open('model/indian_songs_dict.pkl', 'rb')) 
+with (BASE_DIR / "model" / "indian_songs_dict.pkl").open("rb") as f:
+    songs_dict = pickle.load(f)
 movies_df = pd.DataFrame(songs_dict)
-scaled_feature = pickle.load(open('model/scaled_features.pkl', 'rb'))
+with (BASE_DIR / "model" / "scaled_features.pkl").open("rb") as f:
+    scaled_feature = pickle.load(f)
 
 # Helper function to clean song title (remove brackets, remix, lofi, etc.)
 def get_clean_name(name):

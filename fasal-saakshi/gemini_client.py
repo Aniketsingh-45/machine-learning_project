@@ -24,9 +24,12 @@ import os
 import io
 import time
 import logging
+from pathlib import Path
 from PIL import Image
 
 import streamlit as st
+
+BASE_DIR = Path(__file__).resolve().parent
 
 try:
     from google import genai
@@ -101,11 +104,11 @@ def get_api_key() -> str:
         pass
 
     # 4. Check .streamlit/secrets.toml directly from disk
-    secrets_path = os.path.join(os.path.dirname(__file__), ".streamlit", "secrets.toml")
-    if os.path.exists(secrets_path):
+    secrets_path = BASE_DIR / ".streamlit" / "secrets.toml"
+    if secrets_path.is_file():
         try:
             import tomllib
-            with open(secrets_path, "rb") as f:
+            with secrets_path.open("rb") as f:
                 data = tomllib.load(f)
                 k = str(data.get("GEMINI_API_KEY", "")).strip()
                 if k and k not in ("paste-your-key-here", "your-key-here"):

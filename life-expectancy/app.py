@@ -12,7 +12,8 @@ st.set_page_config(
     layout="wide",
 )
 
-MODEL_PATH = Path(__file__).resolve().with_name("life-expectancy-model.pkl")
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "life-expectancy-model.pkl"
 
 SCENARIO_DEFAULTS = {
     "Balanced baseline": {
